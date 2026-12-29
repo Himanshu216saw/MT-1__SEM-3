@@ -1,0 +1,12 @@
+{
+  "name": "online-food-convenience-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:project": "npm --prefix .\\MT1-LABEXAM\\FoodOrdering install",
+    "postinstall": "npm --prefix .\\MT1-LABEXAM\\FoodOrdering install",
+    "start:http": "npm --prefix .\\MT1-LABEXAM\\FoodOrdering run start:http",
+    "start:express": "npm --prefix .\\MT1-LABEXAM\\FoodOrdering run start:express"
+  }
+}
